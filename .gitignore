@@ -1,0 +1,39 @@
+# Rider
+.idea/
+*.sln.iml
+*.idea
+
+# Visual Studio / MSBuild
+bin/
+obj/
+[Oo]bj/
+[Bb]in/
+*.user
+*.userossc
+*.sln.docstates
+*.suo
+*.v12.suo
+*.v12.suo
+*.crunched
+*.db
+*.opensdf
+*.sdf
+*.tmp
+*.vsidx
+*.vsdx
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+
+# NuGet
+packages/
+*.nupkg
+
+# Operating System Files
+.DS_Store
+Thumbs.db
